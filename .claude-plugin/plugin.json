@@ -2,5 +2,8 @@
   "name": "jobless",
   "version": "0.16.0",
   "description": "Job-hunt skills: profile interview, daily job search across LinkedIn, Jobgether, Greenhouse, Lever, Ashby, Hacker News and r/devpt hiring threads and more, and honest cover letters.",
-  "author": { "name": "André Gonçalves" }
+  "author": {
+    "name": "André Gonçalves"
+  },
+  "license": "MIT"
 }

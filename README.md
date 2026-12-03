@@ -78,3 +78,7 @@ config to skip it.
 | r/devpt "Quem está a contratar?" | Monthly thread; Reddit usually blocks plain HTTP, so it is read in the Playwright browser (skipped if that fails) |
 
 Helper: `scripts/jobless.py` (`where`, `init`, `fetch`, `threads`, `new`, `store`, `track`, `list`, `sync`, `sheet-values`, `apply`, `update`), stdlib only.
+
+## License
+
+[MIT](LICENSE)
