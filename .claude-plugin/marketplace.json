@@ -1,0 +1,11 @@
+{
+  "name": "jobless",
+  "owner": { "name": "André Gonçalves" },
+  "plugins": [
+    {
+      "name": "jobless",
+      "source": "./",
+      "description": "Job-hunt skills: profile interview, daily job search, cover letters."
+    }
+  ]
+}

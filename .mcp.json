@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.85",
+        "--browser",
+        "${JOBLESS_BROWSER:-chrome}",
+        "--user-data-dir",
+        "${HOME}/.jobless/${JOBLESS_BROWSER:-chrome}-profile"
+      ]
+    }
+  }
+}

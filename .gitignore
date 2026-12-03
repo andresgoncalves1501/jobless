@@ -1,0 +1,9 @@
+# Personal data folder (config, profile, seen-jobs history). Never commit.
+data/
+
+.DS_Store
+__pycache__/
+*.pyc
+
+# Playwright MCP snapshots and logs
+.playwright-mcp/
